@@ -83,16 +83,17 @@ local tombolTutup = buatTombol({
 	Text = "X",
 })
 
--- Suara "blub" saat NPC berbicara (bisa diganti "rbxassetid://ID_AUDIOMU")
+-- Suara blip teks ala game pixel: ganti angkanya kalau mau bunyi lain
+local ID_SUARA = "rbxassetid://2541098554"
+
 local suara = buat("Sound", {
-	SoundId = "rbxasset://sounds/clickfast.wav",
-	Volume = 0.6,
+	SoundId = ID_SUARA,
+	Volume = 0.8,
 }, gui)
 
-local function blub()
-	-- nada diacak supaya terdengar seperti orang berbicara
-	suara.PlaybackSpeed = 0.45 + math.random() * 0.3
-	suara:Play()
+local function blip()
+	suara.PlaybackSpeed = 0.95 + math.random() * 0.1
+	game:GetService("SoundService"):PlayLocalSound(suara)
 end
 
 local halaman = 0
@@ -126,8 +127,8 @@ local function tampilkan(nomor)
 				return
 			end
 			isi.MaxVisibleGraphemes = i
-			if i % 3 == 1 then -- satu "blub" tiap 3 huruf
-				blub()
+			if i % 2 == 1 then -- satu blip tiap 2 huruf
+				blip()
 			end
 			task.wait(KECEPATAN_KETIK)
 		end
