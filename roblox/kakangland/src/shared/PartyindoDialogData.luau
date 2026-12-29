@@ -1,0 +1,20 @@
+return {
+	NamaNPC = "Partyindo",
+	Dialog = {
+		"Selamat datang di Jurassic Park Kakangland! Hari ini ada pertunjukan dino yang akan menghibur kalian semua.",
+		"Kita panggilkan dinosaurus pertama kita, Pterodactyl!",
+		"Siapa yang bisa memegang ikan ini di tangan saya? Angkat tangan! Nah, kamu! Kamu angkat tangan paling tinggi!",
+		"Apakah Pterodactyl bisa menangkap ikan di tangan penonton? Baiklah, tanpa menunggu lagi mari kita hitung mundur, 1...2...3!",
+		"Hore! Penonton ini bisa melakukan aksi hebat di depan penonton semua. Dan Pterodactyl akan kembali masuk ke habitatnya. Sampai jumpa, Pterodactyl!",
+		"Kita panggilkan dinosaurus kedua kita, Brontosaurus!",
+		"Brontosaurus akan bermain bola di depan kita semua. Ayo kita hitung mundur, 1...2...3!",
+		"Wow! Brontosaurus pemain bola yang hebat! Dia termasuk hewan herbivora.",
+		"Dia bisa menendang bola juga. Wow, tendangan yang sangat kencang! Tapi bolanya sangat jauh.",
+		"Dan Brontosaurus akan kembali ke habitatnya. Sampai jumpa, Brontosaurus!",
+		"Nah, kita lanjut. Kita panggilkan dino terakhir kita: badan kuat, gigi tajam, dan rahang kuat, Tyrannosaurus Rex!",
+		"Apakah T-Rex ini bisa makan 3 porsi daging dalam waktu 2 menit? Oke, kita hitung mundur, 1...2...3!",
+		"Wow! Secepat itu dia langsung melahap 3 sekaligus! Dan T-Rex ini termasuk hewan karnivora loh.",
+		"Baiklah, T-Rex akan kembali ke habitatnya. Dadah, T-Rex!",
+		"Nah, begitulah penonton, itulah pertunjukan dinosaurus hari ini. Sampai jumpa lain waktu!",
+	},
+}

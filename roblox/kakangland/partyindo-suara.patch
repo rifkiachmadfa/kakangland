@@ -1,0 +1,33 @@
+diff --git a/roblox/kakangland/src/client/PartyindoDialog.client.luau b/roblox/kakangland/src/client/PartyindoDialog.client.luau
+index 1979089..21d72a4 100644
+--- a/roblox/kakangland/src/client/PartyindoDialog.client.luau
++++ b/roblox/kakangland/src/client/PartyindoDialog.client.luau
+@@ -83,6 +83,18 @@ local tombolTutup = buatTombol({
+ 	Text = "X",
+ })
+ 
++-- Suara "blub" saat NPC berbicara (bisa diganti "rbxassetid://ID_AUDIOMU")
++local suara = buat("Sound", {
++	SoundId = "rbxasset://sounds/clickfast.wav",
++	Volume = 0.6,
++}, gui)
++
++local function blub()
++	-- nada diacak supaya terdengar seperti orang berbicara
++	suara.PlaybackSpeed = 0.45 + math.random() * 0.3
++	suara:Play()
++end
++
+ local halaman = 0
+ local sedangMengetik = false
+ local sesi = 0 -- membatalkan animasi ketik yang lama
+@@ -114,6 +126,9 @@ local function tampilkan(nomor)
+ 				return
+ 			end
+ 			isi.MaxVisibleGraphemes = i
++			if i % 3 == 1 then -- satu "blub" tiap 3 huruf
++				blub()
++			end
+ 			task.wait(KECEPATAN_KETIK)
+ 		end
+ 		sedangMengetik = false
